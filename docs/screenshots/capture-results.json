@@ -1,0 +1,28 @@
+{
+  "capturedAt": "2026-12-01T07:49:49.918Z",
+  "files": [
+    "01-landing.png",
+    "02-login.png",
+    "03-register.png",
+    "04-feed-light.png",
+    "05-feed-viewport.png",
+    "06-explore.png",
+    "07-profile.png",
+    "08-edit-profile.png",
+    "09-create-post.png",
+    "10-composer-modal.png",
+    "11-notifications.png",
+    "12-bookmarks.png",
+    "13-search.png",
+    "14-settings.png",
+    "15-hashtag.png",
+    "16-post-detail.png",
+    "17-feed-dark.png",
+    "18-profile-dark.png",
+    "19-mobile-feed.png",
+    "20-mobile-profile.png",
+    "21-mobile-explore.png",
+    "22-followers.png",
+    "23-following.png"
+  ]
+}
